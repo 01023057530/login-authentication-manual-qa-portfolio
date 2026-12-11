@@ -1,0 +1,1 @@
+Manual QA portfolio demonstrating login and authentication test case design, fictional test data, and Given-When-Then bug reports.
